@@ -3,10 +3,10 @@ Usaremos o padrão de MVC neste projeto.
 ## VIEW
 
 * Pastas : public - pasta raiz da view, tudo referente a view ficará dentro desta pasta
-** public/assets - pasta onde estará nossas pasta de scripts, scss e fontes, e os scripts principais com o scss principal.
-** public/assets/scripts - pasta onde terá os scripts de cada pagina
-** public/assets/scss - pasta onde terá nossos arquivos sass
-** public/assets/fonts - pasta com as fontes do projeto
+* public/assets - pasta onde estará nossas pasta de scripts, scss e fontes, e os scripts principais com o scss principal.
+* public/assets/scripts - pasta onde terá os scripts de cada pagina
+* public/assets/scss - pasta onde terá nossos arquivos sass
+* public/assets/fonts - pasta com as fontes do projeto
 
 ## CONTROLLER
 Nosso controller funcionará apenas para entregar informação para nossa view, funcionará mais como uma api.
